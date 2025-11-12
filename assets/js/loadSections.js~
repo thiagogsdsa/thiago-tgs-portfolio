@@ -1,0 +1,34 @@
+// assets/js/loadSections.js
+
+document.addEventListener('DOMContentLoaded', () => {
+  const sections = [
+  'sections/banner.html',
+  'sections/about.html',
+  'sections/education.html',
+  'sections/skills.html',
+  'sections/softskills.html',
+  'sections/certifications.html',
+  'sections/projects_ds.html',
+  'sections/projects_tech.html',
+  'sections/posts.html',
+  'sections/contact.html',
+  'sections/footer.html'
+];;
+
+  const container = document.getElementById('content-wrapper');
+
+  sections.forEach(path => {
+    fetch(path)
+      .then(response => {
+        if (!response.ok) {
+          throw new Error(`HTTP error! Status: ${response.status}`);
+        }
+        return response.text();
+      })
+      .then(html => {
+        container.insertAdjacentHTML('beforeend', html);
+      })
+      .catch(err => console.error(`Error loading ${path}:`, err));
+  });
+});
+

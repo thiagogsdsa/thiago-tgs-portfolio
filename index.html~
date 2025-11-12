@@ -1,0 +1,376 @@
+<!DOCTYPE HTML>
+<!--
+	Editorial by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Data Science Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Main -->
+					<div id="main">
+						<div class="inner">
+
+
+							<!-- Header -->
+								<header id="header">
+									<a href="index.html" class="logo"><strong>Data Science Portfolio</strong> by Thiago Guimarães</a>
+								</header>
+
+
+							<!-- Banner -->
+								<section id="banner">
+									<div class="content">
+										<header>
+											<h1>Hi, welcome to my Data Science portfolio.</h1>
+										    <p>This page showcases how I <strong>apply Data Science tools and concepts</strong> to address real-world business problems using public datasets.</p>
+
+										</header>
+                                        <p>This page also includes my <strong>professional background</strong>, technical skills, and key Data Science tools and concepts. Don’t hesitate to contact me using the links at the bottom.</p>
+
+									</div>
+									<span class="image object">
+										<img style="object-position: top;" src="images/profile_picture.jpg" alt="" />
+									</span>
+								</section>
+
+
+							<!-- Section -->
+								<section>
+									<header class="main">
+										<h2>ABOUT ME</h2>
+									</header>
+									<br>
+
+									<!-- Content -->
+										<h2 id="content">My name is Thiago Guimarães Santos.</h2>
+										<p>I am a <b>mathematician</b> with an <b>MBA in Data Science</b>, passionate about applying <b>mathematical</b> and <b>statistical reasoning</b> to real-world challenges. I have a <b>curious</b>, <b>disciplined</b>, and <b>analytical</b> mindset, driven by the search for structure, meaning, and insight.</p>
+
+<p>I discovered Data Science in 2022 and have been fully engaged ever since — dedicating my time and energy to projects that <b>solve business problems</b> through <b>data-driven methods</b>, <b>statistical modeling</b>, and <b>machine learning</b>.</p>
+
+<p>I currently work as a <b>Python developer and data scientist</b> at a data-driven company, where I build <b>automation bots</b> and lead a <b>document classification</b> initiative using machine learning and text mining. This project is also the core of my <b>final MBA thesis</b> and is evolving into a real product.</p>
+
+								</section>
+
+								<!-- Section -->
+									<section>
+										<header class="main">
+									<!-- Section -->
+										<section>
+											<header class="main">
+												<h2>EDUCATION</h2>
+											</header>
+
+											<!-- Content -->
+											<ul>
+												<li><b>MBA in Data Science</b> — University of São Paulo (USP/ESALQ) Out 2014 – Dec 2024 </li>
+												<li><b>Bachelor in Mathematics</b> — Federal University of Santa Catarina (UFSC) Mar 2015 – Dec 2019</li>
+												
+											</ul>
+										</section>
+
+							<!-- Section -->
+								<section>
+									<header class="major">
+										<h2>TECHNICAL SKILLS</h2>
+									</header>
+									<div class="features">
+										<article>
+											<span class="icon solid fa-chess"></span>
+											<div class="content">
+												<h3>Data Extraction, Storage and Processing</h3>
+												<ul>
+													<li><strong>SQL</strong>, <strong>Postgres</strong>, <strong>MySQL</strong>, <strong>SQLite</strong></li>
+													<li><strong>ElasticSearch</strong></li>
+													<li><strong>MongoDB</strong></li>
+													<li><strong>Python</strong></li>
+													<li><strong>Spark (PySpark API)</strong></li>
+												</ul>
+											</div>
+										</article>
+										<article>
+											<span class="icon solid fa-signal"></span>
+											<div class="content">
+												<h3>Statistics and Data Visualization</h3>
+												<ul>
+													<li><strong>Descriptive statistics</strong>, <strong>cohort analysis</strong>, <strong>inferential statistics</strong>, <strong>causal inference</strong>, <strong>AB testing</strong> and <strong>survival analysis</strong>.</li>
+													<li><strong>Matplotlib</strong>, <strong>Seaborn</strong> and <strong>Plotly</strong></li>
+													<li><strong>Streamlit</strong>, <strong>Metabase</strong> and <strong>PowerBI</strong></li>
+												</ul>
+											</div>
+										</article>
+										<article>
+											<span class="icon solid fa-brain"></span>
+											<div class="content">
+												<h3>Artificial Intelligence</h3>
+												<ul>
+													<li><strong>Data cleaning</strong>, <strong>feature engineering</strong>, <strong>data preparation</strong>, <strong>dimensionality reduction</strong>, <strong>addressing class imbalance</strong>, <strong>feature selection</strong> and <strong>model tunning</strong></li>
+													<li><strong>Machine Learning</strong>, <strong>Deep Learning</strong> and <strong>LLM</strong> models for <strong>classification</strong>, <strong>regression</strong>, <strong>clustering</strong>, <strong>time series</strong>, <strong>NLP</strong> and <strong>multi-agents systems</strong></li>
+													<li><strong>Performance metrics</strong> to <strong>evaluate</strong> artificial inteligence <strong>algorithms</strong> as well as <strong>model explainability</strong> to <strong>understand</strong> model <strong>predictions</strong></li>
+												</ul>
+											</div>
+										</article>
+										<article>
+											<span class="icon solid fa-rocket"></span>
+											<div class="content">
+												<h3>Development Tools and Deployment</h3>
+												<ul>
+													<li><strong>Git</strong>, <strong>Github</strong> </li>
+													<li><strong>Linux</strong>
+													<li><strong>Continuous Integration</strong>and <strong>Continuous Deployment</strong></li>
+													<li> <strong>FastAPI</strong></li>
+													<li><strong>Docker</strong>, and <strong>Telegram bot</strong></li>
+													<li><strong>AWS</strong> and <strong>Streamlit Cloud</strong></li>
+												</ul>
+											</div>
+										</article>
+									</div>
+								</section>
+
+								<!-- Section -->
+								<section>
+									<header class="major">
+										<h2>CERTIFICATIONS</h2>
+									</header>
+									<div class="features">
+										<article>
+											<a 
+												class="image" 
+												href="https://www.credly.com/badges/34baac5b-2344-4a43-b12d-33555d096406/public_url"
+												alt>
+												<img 
+													src="images/aws-certified-machine-learning-specialty_600_600.png"
+													alt="AWS Machine Learning Specialist Badge" 
+													height="200"
+													width="200"
+													style="padding: 5%;"												
+												>
+											</a>
+										</article>
+										<article>
+											<a 
+												class="image" 
+												href="https://www.credly.com/badges/6f274a45-e7b0-4952-a4f9-029de6e02135/public_url"
+												alt>
+												<img 
+													src="images/aws-certified-cloud-practitioner_600_600.png"
+													alt="AWS Cloud Practitioner Badge" 
+													height="200"
+													width="200"
+													style="padding: 5%;"												
+												>
+											</a>
+										</article>
+									</div>
+								</section>
+
+
+								<!-- Section -->
+								<section>
+									<header class="major">
+										<h2>SOFT SKILLS</h2>
+									</header>
+									<div class="features">
+										<article>
+											<span class="icon solid fa-gem"></span>
+											<div class="content">
+												<ul>
+													<li><strong>Problem Solving</strong></li>
+													<li><strong>Communication</strong></li>
+													<li><strong>Initiative and Proactivity</strong></li>
+													<li><strong>Resilience</strong></li>
+													<li><strong>Analytical Thinking and Critical Thinking</strong></li>
+												</ul>
+											</div>
+										</article>
+										<article>
+											<span class="icon solid fa-people-carry"></span>
+											<div class="content">
+												<ul>
+													<li><strong>Leadership</strong></li>
+													<li><strong>Self-motivation</strong></li>
+													<li><strong>Adaptability</strong></li>
+													<li><strong>Teamwork</strong></li>
+													<li><strong>Lifelong learning</strong></li>
+												</ul>
+											</div>
+										</article>
+									</div>
+								</section>
+
+								<!-- Section -->
+								<section>
+									<header class="major">
+										<h2><em> Posts & Articles</em></h2>
+									</header>
+									<div class="posts">
+										<article>
+											<a class="image"><img src="images/posts_medium_linkedin.png" alt="" /></a>
+											<h3>LinkedIn Posts</h3>
+		                                    <ul class="actions">
+												<li><a href="https://www.linkedin.com/in/thiagogsdsa/recent-activity/all/" class="button">Go to the LinkedIn Posts</a></li>
+											</ul>
+
+
+											<h3>Medium Posts</h3>
+                                            <ul class="actions">
+												<li><a href="https://medium.com/@thiago.guimaraes.sto" class="button">Go to the Medium Posts</a></li>
+											</ul>
+
+
+										</article>
+									</div>
+								</section>
+
+								
+							<!-- Section -->
+								<section>
+									<header class="major">
+										<h2>DATA SCIENCE PROJECTS</h2>
+									</header>
+									<div class="posts">
+										<article>
+											<a href="https://github.com/thiagogsdsa/mathematical-optimization-projects" class="image"><img src="images/optimization.png" alt="" /></a>
+											<h3>5 Classical Mathematical Optimization Project</h3>
+											<p><i>July 2025</i></p>
+                                            <p>This repository presents a collection of mathematical optimization projects implemented in Python. Each project explores a different optimization technique, from linear programming to multi-objective methods, with increasing complexity. The goal is to demonstrate how mathematical models can be applied to real-world problems using modern solvers.</p>
+										<h4>Tools:</h4>
+											<ul>
+												<li><i>Python.</li>
+												<li>Git, Github and Linux.</li>
+												<li>PuLP</li>
+												<li>CBC Solver.</li>
+												<li>Docker.</li>
+												<li>Linear Programming</li>
+												<li>MILP</li>
+												<li>Greedy Heuristic</i></li>
+												<li>Simulated Annealing</i></li>
+												<li>Facility Location Modeling </i></li>
+											</ul>
+											<ul class="actions">
+												<li><a href="https://github.com/thiagogsdsa/mathematical-optimization-projects" class="button">Go to the project</a></li>
+											</ul>
+										</article>
+										<article>
+											<a href="https://github.com/thiagogsdsa/ahp-candidate-ranking" class="image"><img src="images/AHP_Candidate_Ranking_System_for_Hiring.png" alt="" /></a>
+											<h3>AHP-Based Candidate Ranking System for Data Scientist Hiring</h3>
+											<p><i>June 2025</i></p>
+						
+											<p>Implemented the Analytic Hierarchy Process (AHP) to support a Data Science team in ranking six final candidates. In addition to technical qualifications, the model considered soft skills, communication, experience, and cultural fit, ensuring a transparent and consistent multi-criteria decision-making process.</p>
+											<h4>Tools:</h4>
+											<ul>
+												<li><i>Python</li>
+												<li>NumPy</li>
+												<li>Git, Github, Linux</li>
+												<li>Pandas</li>
+												<li>Jupyter Notebook</i></li>
+											</ul>
+											<ul class="actions">
+												<li><a href="https://github.com/thiagogsdsa/ahp-candidate-ranking" class="button">Go to the project</a></li>
+											</ul>
+										</article>
+										<article>
+											<a href="https://github.com/ds-gustavo-cunha/Insiders-Project/tree/master/Insiders_Clustering" class="image"><img src="images/fraud.png" alt="" /></a>
+											<h3>Fraud Detection</h3>
+											<p><i>November 2021</i></p>
+											<p>The All in One Place company is a multi-brand outlet company that sells second-line products of several brands at a lower price through e-commerce. <br />Within just one year of operation, the marketing team realized that some customers buy more expensive products with high frequency and contribute to a significant portion of the company's revenue. <br />This project aims to <strong>determine</strong> who are the <strong>customers eligible</strong> to participate in the <strong>Insiders program</strong>. Once this list is ready, the Marketing team will carry out a sequence of personalized and exclusive actions to this group of people to increase their sales and purchase frequency.</p>
+											<p>The final solution <b>answers business questions</b>, validates business hypotheses, creates a <b>Metabase reporting dashboard</b> and implements a solution architecture in the <b>AWS cloud</b>.</p>
+											<h4>Tools:</h4>
+											<ul>
+												<li><i>SQL, SQLite & MySQL.</li>
+												<li>Python.</li>
+												<li>Git, Github, Gitlab and Linux.</li>
+												<li>Clustering machine learning algorithms.</li>
+												<li>Airflow.</li>
+												<li>AWS and Streamlit Cloud.</li>
+												<li>Metabase.</i></li>
+											</ul>
+											<ul class="actions">
+												<li><a href="https://github.com/ds-gustavo-cunha/Insiders-Project/tree/master/Insiders_Clustering" class="button">Go to the project</a></li>
+											</ul>
+										</article>
+										<article>
+											<a href="https://github.com/ds-gustavo-cunha/Rossmann-Store-Sales/tree/master/rossmann_store_sales" class="image"><img src="images/sales_prediction.jpg" alt="" /></a>
+											<h3>Sales prediction</h3>
+											<p><i>October 2021</i></p>
+											<p>Rossmann is a company that operates over 3,000 drug stores in 7 European countries. Its products range includes up to 21,700 items and can vary depending on the size of the shop and the location. <br />Rossmann store managers need <strong>daily sales predictions</strong> for up to <strong>six weeks in advance</strong> so as to plan infrastructure investments in their stores (will the next six weeks' sales be high enough to balance infrastructure investment?).</p>
+											<p> The final solution for this problem is a <b>Telegram bot</b> where the user just needs to type the number of the store and the bot will quickly answer the sales prediction for this given store in the next six weeks. <br />Besides, if the final user wants more detailed information about this six weeks prediction, he (she) could get further details on a <b>Streamlit data App</b>, with an interactive chart, on sales prediction over these six weeks. <br />Furthermore, on this data App, the user can also read the entire project overview to understand further how this prediction is made.</p>
+											<h4>Tools:</h4>
+											<ul>
+												<li><i>Python.</li>
+												<li>Git, Github, Gitlab and Linux.</li>
+												<li>Forecasting with regression machine learning algorithms.</li>
+												<li>Flask API.</li>
+												<li>Heroku and Telegram bot.</li>
+												<li>Streamlit.</i></li>
+											</ul>
+											<ul class="actions">
+												<li><a href="https://github.com/ds-gustavo-cunha/Rossmann-Store-Sales/tree/master/rossmann_store_sales" class="button">Go to the project</a></li>
+											</ul>
+										</article>
+										<article>
+											<a href="https://github.com/ds-gustavo-cunha/Health-Insurance-Cross-Sell/tree/master/health_insurance_cross_sell" class="image"><img src="images/health_insurance.jpg" alt="" /></a>
+											<h3>Health Insurance Cross-Sell</h3>
+											<p><i>September 2021</i></p>
+											<p>Insurance All is a health insurance company and its products team is analyzing the possibility of <strong>offering a new product</strong>, automobile insurance, for its health insurance clients. <br />Similar to its health insurance, customers of this new insurance plan would have to pay an annual plan to be insured by Insurance All in case of an eventual car accident or damage.</p>
+											<p>In this project, I developed a Machine Learning algorithm that <b>increases</b> the <b>number of contacted interested customers</b> by <b>1,316 and 2,259</b> for 20,000 and 40,000 sales teams contacts so that the <b>estimated revenue increases</b> are respectively <b>U$ 131,600</b> and <b>U$ 225,900</b>.</p>
+											<h4>Tools:</h4>
+											<ul>
+												<li><i>SQL, Postgres.</li>
+												<li>Python.</li>
+												<li>Git, Github, Gitlab and Linux.</li>
+												<li>Rank-to-learn machine learning algorithms.</li>
+												<li>Flask API.</li>
+												<li>Heroku and Google Sheets.</i></li>
+											</ul>
+											<ul class="actions">
+												<li><a href="https://github.com/ds-gustavo-cunha/Health-Insurance-Cross-Sell/tree/master/health_insurance_cross_sell" class="button">Go to the project</a></li>
+											</ul>
+										</article>
+									</div>
+								</section>
+
+								<!-- Section -->
+									<section>
+										<header class="major">
+											<h2>CONTACT </h2>
+										</header>
+										<p>If you have any questions about my projects, data science roles, or anything else you find relevant, don’t hesitate to reach out!                                    
+                                        </p>
+
+										<ul class="contact">
+											<li class="icon solid fa-envelope">thiago.guimaraes.sto@gmail.com</li>
+											<li class="icon brands fa-linkedin"><a href="https://www.linkedin.com/in/thiagogsdsa/">LinkedIn</a></li>
+											<li class="icon brands fa-github"><a href="https://github.com/thiagogsdsa/">Github</a></li>
+											<li class="icon brands fa-medium-m"><a href="https://medium.com/@thiago.guimaraes.sto">Medium</a></li>
+										</ul>
+									</section>
+								<!-- Section -->
+								<section>
+									<footer>
+										<p class="copyright" style="text-align: center; font-size:0.75em;">
+  Built with <a href="https://html5up.net">HTML5 UP</a> design template. Images from <a href="https://unsplash.com">Unsplash</a>.
+                                        </p>
+									</footer>						
+								</section>
+							</div>
+					</div>
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+	</body>
+</html>
