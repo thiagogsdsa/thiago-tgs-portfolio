@@ -2260,19 +2260,12 @@ button,
 
 
 #menu {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 230px;
-  height: 100%;
+  position: relative;
+  width: 100%;
   background: #c86b58;
   color: #fff;
-  padding: 2em 1.5em;
-  overflow-y: auto;
-  box-shadow: 2px 0 10px rgba(0,0,0,0.2);
-  z-index: 1000;
+  padding: 2em 2em;
 }
-
 
 #menu h1 {
   font-size: 1.3em;
@@ -2342,10 +2335,7 @@ button,
 }
 
 
-#main {
-  margin-left: 260px; /* para não sobrepor o menu */
-  padding: 2em;
-}
+
 
 #menu .subtitle {
   display: block;
@@ -2368,5 +2358,17 @@ button,
 
 .image-gallery .thumbnails img:hover {
   border: 2px solid #0077ff;
+}
+
+#menu > ul > li > a {
+  text-align: center;
+}
+
+#menu > ul > li > ul {
+  text-align: center;
+}
+
+#menu > ul > li > ul a {
+  display: block;
 }
 
